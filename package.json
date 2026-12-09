@@ -1,0 +1,25 @@
+{
+  "name": "antigravity-hakimi-windows",
+  "version": "1.0.0",
+  "description": "Windows x64 port of antigravity-hakimi: standalone Hakimi client builder with account region / free-tier unlock for Google Antigravity",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:hakimi": "powershell -NoProfile -ExecutionPolicy Bypass -File ./build-hakimi.ps1",
+    "unlock:cli": "node scripts/hakimi-unlock.js patch",
+    "status": "node scripts/hakimi-unlock.js status",
+    "doctor": "node scripts/hakimi-unlock.js status",
+    "pretest": "node -v",
+    "test": "node --test test/*.test.js",
+    "package": "node scripts/package-release.js"
+  },
+  "keywords": [
+    "antigravity",
+    "hakimi",
+    "windows",
+    "x64",
+    "region-unlock"
+  ],
+  "license": "MIT"
+}
